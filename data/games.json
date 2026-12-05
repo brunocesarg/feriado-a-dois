@@ -16,7 +16,7 @@
      "preco": 426.55,
      "nome": "Jogo Grand Theft Auto VI (GTA 6) PS5 Rockstar",
      "url": "https://www.buscape.com.br/jogos-ps5/jogo-grand-theft-auto-vi-gta-6-ps5-rockstar",
-     "lojas": 3
+     "lojas": 4
     }
    ],
    "historico": [
@@ -354,6 +354,11 @@
      "2026-12-04T06:41-03:00",
      426.55,
      "Americanas"
+    ],
+    [
+     "2026-12-05T08:57-03:00",
+     426.55,
+     "Americanas"
     ]
    ]
   },
@@ -415,6 +420,13 @@
      "preco": 382.19,
      "nome": "Jogo PS5 EA Sports FC 27, ELECTRONIC ARTS",
      "url": "https://www.buscape.com.br/lead?oid=1580470959",
+     "lojas": 1
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 447.3,
+     "nome": "FC 27 Novo FIFA 27 PS 5 Mídia Física Totalmente em Português Novo Lacr",
+     "url": "https://www.buscape.com.br/lead?oid=1583927768",
      "lojas": 1
     }
    ],
@@ -713,10 +725,15 @@
      "2026-12-04T06:41-03:00",
      260.1,
      "Magazine Luiza"
+    ],
+    [
+     "2026-12-05T08:57-03:00",
+     260.1,
+     "Magazine Luiza"
     ]
    ]
   }
  },
- "atualizado": "2026-12-04T23:54-03:00",
+ "atualizado": "2026-12-05T08:57-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
