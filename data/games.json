@@ -369,6 +369,11 @@
      "2026-12-07T10:25-03:00",
      426.55,
      "Americanas"
+    ],
+    [
+     "2026-12-08T01:23-03:00",
+     426.55,
+     "Americanas"
     ]
    ]
   },
@@ -750,10 +755,15 @@
      "2026-12-07T10:25-03:00",
      260.1,
      "Magazine Luiza"
+    ],
+    [
+     "2026-12-08T01:23-03:00",
+     260.1,
+     "Magazine Luiza"
     ]
    ]
   }
  },
- "atualizado": "2026-12-07T10:25-03:00",
+ "atualizado": "2026-12-08T01:23-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
