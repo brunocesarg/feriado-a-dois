@@ -16,7 +16,7 @@
      "preco": 426.55,
      "nome": "Jogo Grand Theft Auto VI (GTA 6) PS5 Rockstar",
      "url": "https://www.buscape.com.br/jogos-ps5/jogo-grand-theft-auto-vi-gta-6-ps5-rockstar",
-     "lojas": 4
+     "lojas": 3
     }
    ],
    "historico": [
@@ -381,20 +381,13 @@
    "nome": "EA Sports FC 27",
    "alvo": 250,
    "preco": 260.1,
-   "loja": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1578818162",
+   "loja": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1579158548",
    "min": 260.1,
    "max": 341.91,
    "ultimo_alerta": 260.1,
    "aviso": "R$ 260 na Magazine Luiza. Menor preço já visto (antes R$ 291).",
    "ofertas": [
-    {
-     "loja": "Magazine Luiza",
-     "preco": 260.1,
-     "nome": "EA Sports FC 27 para PS5, PS5",
-     "url": "https://www.buscape.com.br/lead?oid=1578818162",
-     "lojas": 1
-    },
     {
      "loja": "Amazon",
      "preco": 260.1,
@@ -764,6 +757,6 @@
    ]
   }
  },
- "atualizado": "2026-12-08T01:23-03:00",
+ "atualizado": "2026-12-08T15:26-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
