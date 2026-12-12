@@ -389,20 +389,53 @@
      "2026-12-11T02:53-03:00",
      426.55,
      "Americanas"
+    ],
+    [
+     "2026-12-12T11:48-03:00",
+     426.55,
+     "Americanas"
     ]
    ]
   },
   "fc27": {
    "nome": "EA Sports FC 27",
    "alvo": 250,
-   "preco": 360.96,
-   "loja": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1580470959",
+   "preco": 260.1,
+   "loja": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1579158548",
    "min": 260.1,
    "max": 360.96,
    "ultimo_alerta": 260.1,
    "aviso": "R$ 260 na Magazine Luiza. Menor preço já visto (antes R$ 291).",
    "ofertas": [
+    {
+     "loja": "Amazon",
+     "preco": 260.1,
+     "nome": "EA Sports FC 27 - PlayStation 5",
+     "url": "https://www.buscape.com.br/lead?oid=1579158548",
+     "lojas": 1
+    },
+    {
+     "loja": "Amazon",
+     "preco": 265.9,
+     "nome": "EA Sports FC 27 - PlayStation 4",
+     "url": "https://www.buscape.com.br/lead?oid=1580163711",
+     "lojas": 1
+    },
+    {
+     "loja": "Fast Shop",
+     "preco": 338.11,
+     "nome": "Jogo PS5 EA Sports FC 27 Edição Standard - Sony",
+     "url": "https://www.buscape.com.br/lead?oid=1578619476",
+     "lojas": 1
+    },
+    {
+     "loja": "Magazine Luiza",
+     "preco": 354.24,
+     "nome": "Jogo EA Sports FC 27 PlayStation 5 Sony",
+     "url": "https://www.buscape.com.br/lead?oid=1582344839",
+     "lojas": 1
+    },
     {
      "loja": "Magazine Luiza",
      "preco": 360.96,
@@ -760,10 +793,15 @@
      "2026-12-11T20:30-03:00",
      360.96,
      "Magazine Luiza"
+    ],
+    [
+     "2026-12-12T11:48-03:00",
+     260.1,
+     "Amazon"
     ]
    ]
   }
  },
- "atualizado": "2026-12-11T20:30-03:00",
+ "atualizado": "2026-12-12T11:48-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
