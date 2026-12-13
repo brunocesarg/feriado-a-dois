@@ -394,6 +394,11 @@
      "2026-12-12T11:48-03:00",
      426.55,
      "Americanas"
+    ],
+    [
+     "2026-12-13T02:57-03:00",
+     426.55,
+     "Americanas"
     ]
    ]
   },
@@ -802,6 +807,6 @@
    ]
   }
  },
- "atualizado": "2026-12-12T11:48-03:00",
+ "atualizado": "2026-12-13T02:57-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
