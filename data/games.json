@@ -425,14 +425,21 @@
   "fc27": {
    "nome": "EA Sports FC 27",
    "alvo": 250,
-   "preco": 260.1,
-   "loja": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1579158548",
-   "min": 260.1,
+   "preco": 241.53,
+   "loja": "Americanas",
+   "url": "https://www.buscape.com.br/lead?oid=1580399313",
+   "min": 241.53,
    "max": 360.96,
-   "ultimo_alerta": 260.1,
-   "aviso": "R$ 260 na Magazine Luiza. Menor preço já visto (antes R$ 291).",
+   "ultimo_alerta": 241.53,
+   "aviso": "R$ 242 na Americanas. Menor preço já visto (antes R$ 260); abaixo do seu alvo de R$ 250.",
    "ofertas": [
+    {
+     "loja": "Americanas",
+     "preco": 241.53,
+     "nome": "Jogo EA Sports FC 27 PS5",
+     "url": "https://www.buscape.com.br/lead?oid=1580399313",
+     "lojas": 1
+    },
     {
      "loja": "Amazon",
      "preco": 260.1,
@@ -459,13 +466,6 @@
      "preco": 351.5,
      "nome": "Jogo EA Sports FC 27 PlayStation 5 Sony",
      "url": "https://www.buscape.com.br/lead?oid=1582344839",
-     "lojas": 1
-    },
-    {
-     "loja": "Americanas",
-     "preco": 368.59,
-     "nome": "Jogo EA Sports FC 27 PS5",
-     "url": "https://www.buscape.com.br/lead?oid=1580399313",
      "lojas": 1
     },
     {
@@ -848,10 +848,15 @@
      "2026-12-17T02:52-03:00",
      260.1,
      "Amazon"
+    ],
+    [
+     "2026-12-17T16:44-03:00",
+     241.53,
+     "Americanas"
     ]
    ]
   }
  },
- "atualizado": "2026-12-17T10:04-03:00",
+ "atualizado": "2026-12-17T16:44-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
