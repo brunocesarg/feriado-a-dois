@@ -16,7 +16,7 @@
      "preco": 426.55,
      "nome": "Jogo Grand Theft Auto VI (GTA 6) PS5 Rockstar",
      "url": "https://www.buscape.com.br/jogos-ps5/jogo-grand-theft-auto-vi-gta-6-ps5-rockstar",
-     "lojas": 2
+     "lojas": 3
     }
    ],
    "historico": [
@@ -432,6 +432,11 @@
     ],
     [
      "2026-12-20T02:00-03:00",
+     426.55,
+     "Americanas"
+    ],
+    [
+     "2026-12-21T02:40-03:00",
      426.55,
      "Americanas"
     ]
@@ -883,10 +888,15 @@
      "2026-12-20T02:00-03:00",
      241.53,
      "Americanas"
+    ],
+    [
+     "2026-12-21T02:40-03:00",
+     241.53,
+     "Americanas"
     ]
    ]
   }
  },
- "atualizado": "2026-12-20T18:36-03:00",
+ "atualizado": "2026-12-21T02:40-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
