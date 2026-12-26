@@ -3,8 +3,8 @@
   "gta6": {
    "nome": "GTA 6",
    "alvo": 330,
-   "preco": 426.55,
-   "loja": "Americanas",
+   "preco": 418.41,
+   "loja": "KaBuM!",
    "url": "https://www.buscape.com.br/jogos-ps5/jogo-grand-theft-auto-vi-gta-6-ps5-rockstar",
    "min": 395.12,
    "max": 426.55,
@@ -12,8 +12,8 @@
    "aviso": null,
    "ofertas": [
     {
-     "loja": "Americanas",
-     "preco": 426.55,
+     "loja": "KaBuM!",
+     "preco": 418.41,
      "nome": "Jogo Grand Theft Auto VI (GTA 6) PS5 Rockstar",
      "url": "https://www.buscape.com.br/jogos-ps5/jogo-grand-theft-auto-vi-gta-6-ps5-rockstar",
      "lojas": 3
@@ -464,6 +464,11 @@
      "2026-12-25T22:11-03:00",
      426.55,
      "Americanas"
+    ],
+    [
+     "2026-12-26T06:58-03:00",
+     418.41,
+     "KaBuM!"
     ]
    ]
   },
@@ -522,7 +527,7 @@
     },
     {
      "loja": "Magazine Luiza",
-     "preco": 422.45,
+     "preco": 497,
      "nome": "FC 27 Novo FIFA 27 PS 5 Mídia Física Totalmente em Português Novo Lacr",
      "url": "https://www.buscape.com.br/lead?oid=1583927768",
      "lojas": 1
@@ -938,10 +943,15 @@
      "2026-12-25T07:32-03:00",
      241.53,
      "Americanas"
+    ],
+    [
+     "2026-12-26T06:58-03:00",
+     241.53,
+     "Americanas"
     ]
    ]
   }
  },
- "atualizado": "2026-12-25T22:11-03:00",
+ "atualizado": "2026-12-26T06:58-03:00",
  "fonte": "Buscapé (Amazon, Kabum, Magalu, Fast Shop e outras)"
 }
